@@ -81,7 +81,7 @@ IntelliSense (`kb(editor.action.triggerSuggest)`) will show you the available la
 
 ![Language ID IntelliSense](images/overview/language-id-intellisense.png)
 
-## Next steps
+german## Next steps
 
 Now you know that VS Code has support for the languages you care about. Read on...
 

@@ -13,7 +13,7 @@ VS Code detects the operating system's UI language and prompts you to install th
 
 After installing the Language Pack extension and following the prompt to restart, VS Code uses the Language Pack matching your operating system's UI language.
 
->**Note**: This article explains how to change the display language in the VS Code UI via Language Packs such as French or Chinese. If you want to add programming language support, for example for C++ or Java, refer to the [Programming Languages](/docs/languages/overview.md) section of the documentation.
+>**Note**: This article explains how to change the display language in the VS Code UI via Language Packs such as French or Chinese. If you want to add programming language support, for example for C++ or Java, refer to the [Programming Languages][def] section of the documentation.
 
 ## Changing the Display Language
 
@@ -87,4 +87,8 @@ Yes, the [Visual Studio Code Community Localization Project](https://aka.ms/vsco
 
 ### How can I enable a programming language like Python?
 
-Refer to the [Programming Languages](/docs/languages/overview.md) section to learn how to install support for programming languages, such as PHP, Python, and Java.
+Refer to the [Programming Languages][de
+] section to learn how to install support for programming languages, such as PHP, Python, and Java.
+
+
+[def]: /docs/languages/overview.md
